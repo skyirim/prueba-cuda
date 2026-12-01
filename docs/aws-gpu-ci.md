@@ -133,7 +133,7 @@ GitHub no ofrece retención indefinida gratuita de artifacts; para archivado per
 | Incidencia | Resultado esperado |
 | --- | --- |
 | Sin aprobación o AMI no certificada | CI se omite o falla cerrada, sin EC2 |
-| No existe cuota GPU/Spot compatible | Fallo del job, motivo visible |
+| Cuota Spot G/VT insuficiente en la región | Bloquear el lanzamiento y usar la [plantilla para AWS Support](plantilla-cuota-spot-cuda.md) con los valores comprobados |
 | Spot sin capacidad | Reconsultar las ofertas aprobadas antes de reintentar |
 | SSM no registra EC2 | Fallo controlado, terminal EC2, watchdog de respaldo |
 | GCC o nvcc falla | stdout/stderr SSM completos, job GitHub error y artifact |
