@@ -22,11 +22,11 @@ Hello AWS Support,
 
 Could you please increase the All G and VT Spot Instance Requests quota (L-3819A6DF) from [APPLIED_QUOTA] to [REQUESTED_TOTAL] vCPUs in [REGION_NAME] ([REGION_CODE])? We need one [INSTANCE_TYPE] Spot instance for each authorized job.
 
-This project is part of an undergraduate thesis on parallel programming applied to biomedical computing. The reference requires at least 12 physical CPU cores on x86-64, 31 GiB of RAM, and one full NVIDIA GPU with at least 4,352 CUDA cores and 11,264 MiB of usable GPU memory.
+This project is part of an undergraduate thesis on parallel programming applied to biomedical computing.
 
-The selected [INSTANCE_TYPE] provides [CPU_CORES] CPU cores, [INSTANCE_VCPUS] default vCPUs, [RAM_GIB] GiB of RAM, and one full [GPU_MODEL] GPU with [GPU_CUDA_CORES] CUDA cores and [GPU_MEMORY_MIB] MiB of GPU memory. We will use it to compile C and CUDA, run representative tests on the GPU, and collect the results. Our CUDA compatibility tests cover both the EC2 GPU and the reference RTX 2080 Ti (sm_75).
+The selected [INSTANCE_TYPE] provides [CPU_CORES] CPU cores, [INSTANCE_VCPUS] default vCPUs, [RAM_GIB] GiB of RAM, and one full [GPU_MODEL] GPU with [GPU_CUDA_CORES] CUDA cores and [GPU_MEMORY_MIB] MiB of GPU memory.
 
-On [CHECK_TIME_UTC], [USED_VCPUS] vCPUs counted against the regional quota, leaving [FREE_VCPUS] available. The requested total covers that usage and one [INSTANCE_TYPE] instance. We will terminate the instance when the job finishes or reaches its time limit.
+We will terminate the instance when the job finishes or reaches its time limit.
 
 Thank you for reviewing our request.
 ```
