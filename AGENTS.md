@@ -44,6 +44,7 @@ Cada push: validar formato/presencia y consistencia de documentación con CI bar
 - Excluir antes de comparar precios cualquier tipo que no cumpla [docs/hardware-base.md](docs/hardware-base.md), incluidos CPU físicos, CUDA cores de UNA GPU completa, VRAM/RAM, AMI Linux probada y compatibilidad `sm_75`.
 - Recalcular todas las opciones elegibles por región/AZ y registrar motivo de exclusión de cada candidata. La falta de capacidad de la más barata no habilita a bajar recursos; pasar a la siguiente elegible, previa reconsulta.
 - Nunca se presupone que «menor tarifa Spot» implica «capacidad Spot disponible»: la selección requiere gestionar solicitudes fallidas y limpieza. Costes por hora y por job separados.
+- Si la consulta de cuota Spot G/VT confirma que los vCPU libres de una región son insuficientes para la instancia elegida, mantener el lanzamiento bloqueado y usar la [plantilla de solicitud de cuota](docs/plantilla-cuota-spot-cuda.md) para el caso de AWS Support.
 - Mantener pruebas de regresión del filtro y del criterio de selección cada vez que cambie un requisito, GPU, Toolkit o AWS. El controlador no existe aún; esta norma queda ya almacenada para su implementación obligatoria.
 
 ## CODEX-REVIEW-12 — regla permanente de revisiones iterativas

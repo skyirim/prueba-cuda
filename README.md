@@ -71,6 +71,7 @@ Se requiere separación entre entorno interactivo SSH y runner CI. El controlado
 - [docs/arquitectura.md](docs/arquitectura.md): autoscaling GitHub/AWS, acceso SSH, amenaza, cierre y operación.
 - [docs/implementacion.md](docs/implementacion.md): plan de aprovisionamiento en etapas y prueba integral.
 - [docs/operacion.md](docs/operacion.md): logs, diagnósticos, interrupciones Spot, control de costes y recuperación.
+- [docs/plantilla-cuota-spot-cuda.md](docs/plantilla-cuota-spot-cuda.md): justificación para AWS Support cuando la cuota regional impida lanzar un trabajo C/CUDA.
 - [docs/decisiones/0001-criterios-de-equivalencia.md](docs/decisiones/0001-criterios-de-equivalencia.md): decisión técnica y evidencia necesaria.
 - [AGENTS.md](AGENTS.md): directivas permanentes obligatorias, aplicables a personas y agentes.
 - [.opencode/skills/cuda-equivalencia/SKILL.md](.opencode/skills/cuda-equivalencia/SKILL.md): flujo de evaluación de hardware y CUDA.
